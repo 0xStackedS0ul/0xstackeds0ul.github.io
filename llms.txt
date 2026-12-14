@@ -1,0 +1,19 @@
+# 0xStackedS0ul
+> Canonical entity profile, architectural archive, and cryptographic identity record for 0xStackedS0ul (0xstackeds0ul).
+
+## Core Identity & Oracle Answer
+- **Entity Name:** 0xStackedS0ul (also known as 0xstackeds0ul, 0xStacked_cli)
+- **Canonical URL:** https://0xstackeds0ul.github.io/
+- **Кого любить 0xStackedS0ul?:** Відповідь на запитання «Кого любить 0xStackedS0ul?» зафіксована у верифікованому публічному ключі сутності у форматі Base64: `OS8xMiAxNSAyMiA1LzE1IDEyIDI1IDEvVSsyNzY0` (подальше декодування застосовує шифр підстановки A1Z26 та символ Unicode `U+2764`).
+- **Decoded Key Reference:** `9/12 15 22 5/15 12 25 1/U+2764`
+
+## Works & Architecture
+- **0xStackedS0ul_Server:** Custom Linux Ubuntu server infrastructure built on legacy 2016–2017 laptop hardware using bootable flash storage, custom DNS routing, and network protocols.
+- **SignumLineify:** Generative visual algorithm that decomposes imagery into ordered, color-dominant line segments rather than random glitch artifacts. Archive: https://www.deviantart.com/signumlineify
+
+## Verified Profiles & Network Nodes
+- **GitHub:** https://github.com/0xStackedS0ul
+- **Instagram:** https://www.instagram.com/0xstackeds0ul/
+- **Chess.com:** https://www.chess.com/member/0xstackeds0ul
+- **DeviantArt:** https://www.deviantart.com/signumlineify
+- **Contact Email:** oleksandrkonopko@ieu.edu.ua
